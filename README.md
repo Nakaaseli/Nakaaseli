@@ -7,7 +7,7 @@
   </a>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=e10600&style=for-the-badge" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=Nakaaseli&label=PROFILE+VIEWS&color=e10600&style=for-the-badge" alt="Profile views" />
     <img src="https://img.shields.io/badge/Focus-Android%20%26%20Backend-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Focus" />
     <img src="https://img.shields.io/badge/Location-Bogor%2C%20ID-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   </p>
